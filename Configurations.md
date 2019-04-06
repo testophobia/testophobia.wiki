@@ -1,0 +1,134 @@
+# Config Options
+
+The following options are available in the Testophobia config file, or via the configuration object passed to the
+Testophobia instance:
+
+`projectDir`: (string) the desired root project directory for the project | default: cwd
+
+`baseUrl`: (string) the domain of the website or application. Note: no pathing should be handled with this option. Accessing an individual test's page should be done in test files | default: http://localhost:6789
+
+`golden`: (boolean) generate the golden screenshots | default: false
+
+`delay`: (number) the amount of time (in ms) to delay before taking the screenshot for each test
+
+`debug`: (boolean) provides additional output during tests, runs a full version of chromium, pipes browser console output to local CLI  | default: false
+
+`bail`: (boolean) exit immediately upon first test failure  | default: false
+
+`defaultTime`: (number) Posix time (in ms), to be used as the current date/time for any calls to new Date() or Date.now() | default: 2068786800000 (July 23, 2035)
+
+`fileType`: (string) the image type to output (options: jpeg, png) | default: png
+
+`quality`: (number) if jpeg fileType, the quality setting (1-100) for the image | default: 80
+
+`dimensions`: (array) the type / dimensions for the browser window | default: desktop (1024x768) and mobile (375x812)
+
+- `type`: (string) the desired name of the defined device/resolution/dimension
+
+- `width`: (number, in px) the desired width of the screenshot
+
+- `height`: (number, in px) the desired height of the screenshot
+
+- `scale`: (decimal) the scale of the screenshot by percentage (from 0 to 1) (see [__Image Scaling__](#image-scaling) below) | default: 1
+
+`clipRegions`: (array) Region of the window to capture (vs. the whole window) | default null
+
+- `type`: (string) dimension name this maps to
+
+- `left`: (number, in px) the desired left of the screenshot
+
+- `top`: (number, in px) the desired top of the screenshot
+
+- `right`: (number, in px) the desired right of the screenshot
+
+- `bottom`: (number, in px) the desired bottom of the screenshot
+
+- `width`: (number, in px) the desired width of the screenshot, overriding `right`
+
+- `height`: (number, in px) the desired height of the screenshot, overriding `bottom`
+
+`testDirectory`: (string) desired file location for the test screenshots | default: ./testophobia/test-screens
+
+`goldenDirectory`: (string) desired file location for the golden screenshots | default: ./testophobia/golden-screens
+
+`diffDirectory`: (string) desired file location for the diff screenshots (failures) | default: ./testophobia/diffs
+
+`threshold`: (decimal) sets the strictness of the comparison (from 0 to 1) | default: 0.2
+
+`tests`: (string|array) test definitions or glob path to test files
+
+`delayModifier`: (decimal) number multiplied to every delay value to help fine tune the required amount of delay
+
+### Test Definition
+
+Test definition properties:
+
+`name`: (string) the name of the test (also used as the path, if path is not defined)
+
+`path`: (string) the path to the page to be tested, relative to the baseUrl
+
+`delay`: (number) the amount of time (in ms) on page load to delay before taking the first screenshot
+
+`dimensions`: (array) declare additional dimensions for a test or override existing dimensions of the same `type`
+
+`threshold`: (decimal) sets the strictness of the comparison (from 0 to 1) at the test level
+
+`clipRegions`: (array) `clipsRegions` override per test, see main config `clipRegions` | default null
+
+`actionsClipRegions`: (array) if set, along with clipRegions, will affect all of the action screenshots, while clipRegions only affects the initial test screenshot | default null
+
+`skipScreen`: (boolean) whether to skip taking the initial screenshot after loading
+
+`actions`: (array) list of interactions to perform sequentially. Each action is an object consisting of:
+
+- `description`: (string) unique description of the test action
+
+- `type`: (string) the type of action to run.  supported actions include:
+
+  - `click` - performs a mouse click against the specified target
+
+  - `scroll` - scrolls the element to the desired position
+
+    - `scrollTop`: (number) the desired Y offset (in px) the element should be scrolled to
+
+    - `scrollLeft`: (number) the desired X offset (in px) the element should be scrolled to
+
+  - `setProperty` - set a property on the target HTML element
+
+    - `property`: (string) the desired property to set. examples: value, textContent
+
+    - `value`: (string) the value to set on the property
+
+  - `setAttribute` - set an attribute on the target HTML element
+
+    - `attribute`: (string) the desired attribute to set. examples: disabled, src
+
+    - `value`: (string) the value to set on the attribute
+
+  - `removeAttribute` - remove an attribute on the target HTML element
+
+    - `attribute`: (string) the desired attribute to remove. examples: disabled, src
+
+  - `keypress` - send a keypress event from the target element
+
+    - `key`: (string) the KeyboardEvent key for the key event being dispatched.
+
+  - `input` - mimic the keyboard _typing_ the value into the element
+
+    - `value`: (string) the string of text to _type_ into the element
+
+  - `clearInput` - simulate a _select-all_ and _backspace_ on an input element
+
+  - `hover` - hover the mouse over the specified target
+
+- `target`: (\*) the target HTML element to perform the action on. Takes a selector or element reference
+
+- `delay`: (number) the amount of time (in ms) to delay before taking a screenshot, after performing the action
+
+- `threshold`: (decimal) sets the strictness of the comparison (from 0 to 1) at the test action level
+
+- `clipRegions`: (array) `clipsRegions` override per action, see main config `clipRegions` | default null
+
+- `skipScreen`: (boolean) whether to skip taking a screenshot after performing the action
+
+- `excludeDimensions`: (array) list of dimensions for which the screen capture of the action should be ignored
