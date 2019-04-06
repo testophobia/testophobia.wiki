@@ -32,4 +32,4 @@ __npx__ command when invoking __testophobia__.
 
 View the [[Tutorial|tutorial]]
 
-See all [[Configuration Options|configuration]]
+See all [[Configuration Options|configurations]]
