@@ -26,6 +26,6 @@ __npx__ command when invoking __testophobia__.
 
 ## Next Steps 
 
-View the [[Tutorial|tutorial]]
+View the [[Tutorial|Tutorial]]
 
-See all [[Configuration Options|configurations]]
+See all [[Configuration Options|Configurations]]
