@@ -1,6 +1,8 @@
 The following options are available in the Testophobia config file, or via the configuration object passed to the
 Testophobia instance:
 
+### testophobia.config.js
+
 `projectDir`: (string) the desired root project directory for the project | default: cwd
 
 `baseUrl`: (string) the domain of the website or application. Note: no pathing should be handled with this option. Accessing an individual test's page should be done in test files | default: http://localhost:6789
@@ -27,7 +29,7 @@ Testophobia instance:
 
 - `height`: (number, in px) the desired height of the screenshot
 
-- `scale`: (decimal) the scale of the screenshot by percentage (from 0 to 1) (see [__Image Scaling__](#image-scaling) below) | default: 1
+- `scale`: (decimal) the scale of the screenshot by percentage (from 0 to 1) (see [[Image Scaling|Image Scaling]]) | default: 1
 
 `clipRegions`: (array) Region of the window to capture (vs. the whole window) | default null
 
