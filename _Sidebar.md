@@ -1,3 +1,3 @@
-[[Home|testophobia]]
+[[Home|😱 testophobia]]
 
 [[Configurations|configurations]]
