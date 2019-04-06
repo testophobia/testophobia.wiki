@@ -1,5 +1,3 @@
-# Testophobia Viewer
-
 Testophobia includes a web-based viewer tool, for comparing and resolving test failures.  When a test run has failures,
 the viewer will automatically be displayed in your default browser.
 
