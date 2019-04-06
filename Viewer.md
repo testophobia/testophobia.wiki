@@ -13,3 +13,10 @@ differences in test failures.
 Finally, in the event that the test image is in fact valid, and should replace the current golden snapshot as the new
 golden, you can use the __Apply Golden__ feature of the viewer to apply the new image, without the need to perform
 another _--golden_ run.
+
+The viewer can also be used to view your golden images, in order to manually validate them. To launch the viewer in this
+way, run this command in your testophobia project root (where your testophobia.config.js file lives):
+
+```bash
+$ testophobia-viewer -g
+```
