@@ -26,6 +26,8 @@ Once installed, you'll be able to run the __testophobia__ command.  If the comma
 directory is probably missing from your PATH. If you did not install Testophobia globally, you'll want to prepend the
 __npx__ command when invoking __testophobia__.
 
-[[Tutorial|tutorial]]
+## Next Steps 
 
-[[Configurations|configuration]]
+View the [[Tutorial|tutorial]]
+
+See all [[Configuration Options|configuration]]
