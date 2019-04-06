@@ -1,5 +1,3 @@
-# Command Line Options
-
 The __testophobia__ command optionally takes a few additional arguments:
 
 `[<file|directory|glob> ...]`: Tests can be run ad-hoc by passing the path/glob as a parameter.  This overrides the
