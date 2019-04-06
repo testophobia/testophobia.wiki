@@ -1,4 +1,4 @@
-# Recorder - Chrome DevTools Extension
+## Chrome DevTools Extension
 
 Testophobia also includes a Chrome DevTools extension that you can use to edit tests and easily record a set of
 Testophobia _actions_.
