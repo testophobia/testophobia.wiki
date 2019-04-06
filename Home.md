@@ -1,7 +1,3 @@
-# 😱 Testophobia
-
-Taking the fear out of web application snapshot testing
-
 ## Overview
 
 Testophobia runs your web site/application in a headless web browser<sup>\*</sup> and performs the UI actions that you
