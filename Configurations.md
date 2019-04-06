@@ -1,5 +1,3 @@
-# Config Options
-
 The following options are available in the Testophobia config file, or via the configuration object passed to the
 Testophobia instance:
 
