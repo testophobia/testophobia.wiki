@@ -1,4 +1,4 @@
-😱 Testophobia
+# 😱 Testophobia
 
 Taking the fear out of web application snapshot testing
 
