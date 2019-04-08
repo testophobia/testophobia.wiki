@@ -2,7 +2,7 @@
   * [Command Line Options](./Command-Line-Options)
   * [Configurations](./Configurations)
   * [Tutorial](./Tutorial)
-    * [Part 2](./Tutorial%3A-Part-2)
+    * [2   Generate new project](./Tutorial%3A-2---Generate-new-project)
   * [Viewer](./Viewer)
   * [Recorder](./Recorder)
   * [Javascript API](./Javascript-API)
