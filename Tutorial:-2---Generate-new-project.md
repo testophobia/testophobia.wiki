@@ -9,6 +9,6 @@ So, the first thing we need to do is create a new Testophobia project by generat
 
 <img width="656" height="294" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-2-1.gif">
 
-We choose _config_ to generate a new Testophobia config file, set the base url to wherever we host the site, the image type we want to generate, and the path where our tests files will live.
+We choose _config_ to generate a new Testophobia config file, set the base url to wherever we host the site, the image type we want to generate, and the path where our tests files will live.  A __testophobia.config.js__ file is generated in your current working directory.
 
-I'm running the app on _localhost_ on port _8080_ in another tab using [http-server](https://www.npmjs.com/package/http-server), but feel free to use whatever web server you wish to serve the content of the __site__ folder.  
+I'm running the site on _localhost_ on port _8080_ in another tab using [http-server](https://www.npmjs.com/package/http-server), but feel free to use whatever web server you wish to serve the content of the __site__ folder.  
