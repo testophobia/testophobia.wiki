@@ -79,56 +79,58 @@ Test definition properties:
 
 `skipScreen`: (boolean) whether to skip taking the initial screenshot after loading
 
-`actions`: (array) list of interactions to perform sequentially. Each action is an object consisting of:
+`actions`: (array) list of interactions to perform sequentially. Each action is an object consisting of an _Action Definition_.
 
-- `description`: (string) unique description of the test action
+### Action Definition
 
-- `type`: (string) the type of action to run.  supported actions include:
+`description`: (string) unique description of the test action
 
-  - `click` - performs a mouse click against the specified target
+`type`: (string) the type of action to run.  supported actions include:
 
-  - `scroll` - scrolls the element to the desired position
+- `click` - performs a mouse click against the specified target
 
-    - `scrollTop`: (number) the desired Y offset (in px) the element should be scrolled to
+- `scroll` - scrolls the element to the desired position
 
-    - `scrollLeft`: (number) the desired X offset (in px) the element should be scrolled to
+  - `scrollTop`: (number) the desired Y offset (in px) the element should be scrolled to
 
-  - `setProperty` - set a property on the target HTML element
+  - `scrollLeft`: (number) the desired X offset (in px) the element should be scrolled to
 
-    - `property`: (string) the desired property to set. examples: value, textContent
+- `setProperty` - set a property on the target HTML element
 
-    - `value`: (string) the value to set on the property
+  - `property`: (string) the desired property to set. examples: value, textContent
 
-  - `setAttribute` - set an attribute on the target HTML element
+  - `value`: (string) the value to set on the property
 
-    - `attribute`: (string) the desired attribute to set. examples: disabled, src
+- `setAttribute` - set an attribute on the target HTML element
 
-    - `value`: (string) the value to set on the attribute
+  - `attribute`: (string) the desired attribute to set. examples: disabled, src
 
-  - `removeAttribute` - remove an attribute on the target HTML element
+  - `value`: (string) the value to set on the attribute
 
-    - `attribute`: (string) the desired attribute to remove. examples: disabled, src
+- `removeAttribute` - remove an attribute on the target HTML element
 
-  - `keypress` - send a keypress event from the target element
+  - `attribute`: (string) the desired attribute to remove. examples: disabled, src
 
-    - `key`: (string) the KeyboardEvent key for the key event being dispatched.
+- `keypress` - send a keypress event from the target element
 
-  - `input` - mimic the keyboard _typing_ the value into the element
+  - `key`: (string) the KeyboardEvent key for the key event being dispatched.
 
-    - `value`: (string) the string of text to _type_ into the element
+- `input` - mimic the keyboard _typing_ the value into the element
 
-  - `clearInput` - simulate a _select-all_ and _backspace_ on an input element
+  - `value`: (string) the string of text to _type_ into the element
 
-  - `hover` - hover the mouse over the specified target
+- `clearInput` - simulate a _select-all_ and _backspace_ on an input element
 
-- `target`: (\*) the target HTML element to perform the action on. Takes a selector or element reference
+- `hover` - hover the mouse over the specified target
 
-- `delay`: (number) the amount of time (in ms) to delay before taking a screenshot, after performing the action
+`target`: (\*) the target HTML element to perform the action on. Takes a selector or element reference
 
-- `threshold`: (decimal) sets the strictness of the comparison (from 0 to 1) at the test action level
+`delay`: (number) the amount of time (in ms) to delay before taking a screenshot, after performing the action
 
-- `clipRegions`: (array) `clipsRegions` override per action, see main config `clipRegions` | default null
+`threshold`: (decimal) sets the strictness of the comparison (from 0 to 1) at the test action level
 
-- `skipScreen`: (boolean) whether to skip taking a screenshot after performing the action
+`clipRegions`: (array) `clipsRegions` override per action, see main config `clipRegions` | default null
 
-- `excludeDimensions`: (array) list of dimensions for which the screen capture of the action should be ignored
+`skipScreen`: (boolean) whether to skip taking a screenshot after performing the action
+
+`excludeDimensions`: (array) list of dimensions for which the screen capture of the action should be ignored
