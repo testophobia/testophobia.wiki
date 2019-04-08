@@ -3,6 +3,7 @@
   * [Configurations](./Configurations)
   * [Tutorial](./Tutorial)
     * [2   Generate new project](./Tutorial%3A-2---Generate-new-project)
+    * [3   Your first test](./Tutorial%3A-3---Your-first-test)
   * [Viewer](./Viewer)
   * [Recorder](./Recorder)
   * [Javascript API](./Javascript-API)
