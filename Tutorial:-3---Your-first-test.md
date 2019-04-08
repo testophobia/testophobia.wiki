@@ -26,3 +26,5 @@ testophobia
     └── home
         └── home-test.js
 ```
+For good measure, let's run the tests now, and confirm that we have a match:
+
