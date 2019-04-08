@@ -5,5 +5,10 @@ At this point, we have our __site__ folder and that's about it.
 site
 ```
 
-So, the first thing we need to do is create a new Testophobia project by generating a config file.  You can do this using the `-i` flag with the Testophobia command.  Just follow the prompts:
+So, the first thing we need to do is create a new Testophobia project by generating a config file.  You can do this using the `testophobia -i` command.  Just follow the prompts:
 
+<img width="656" height="294" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-2-1.gif">
+
+We choose _config_ to generate a new Testophobia config file, set the base url to wherever we host the site, the image type we want to generate, and the path where our tests files will live.
+
+I'm running the app on _localhost_ on port _8080_ in another tab using [http-server](https://www.npmjs.com/package/http-server), but feel free to use whatever web server you wish to serve the content of the __site__ folder.  
