@@ -1,1 +1,3 @@
-coming soon
+In this tutorial, we learned how to create a new Testophobia project, create and run tests, view failures and golden images in the Viewer, and create/edit/playback tests in the Recorder.
+
+This tutorial just scratches the surface of what you can do with Testophobia.  Be sure to check out the [Configurations](https://github.com/testophobia/testophobia/wiki/Configurations) page of the wiki for more library capabilities.
