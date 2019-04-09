@@ -13,4 +13,4 @@ We choose _config_ to generate a new Testophobia config file, set the base url t
 
 <sup>\* I'm running the site on _localhost_ on port _8080_ in another tab using [http-server](https://www.npmjs.com/package/http-server), but feel free to use whatever web server you wish to serve the content of the __site__ folder.</sup>
 
-👉&nbsp;&nbsp;&nbsp;[Part 3](https://github.com/testophobia/testophobia/wiki/Tutorial:-3---Your-first-test)
+👉&nbsp;&nbsp;&nbsp;[Part 3](https://github.com/testophobia/testophobia/wiki/Tutorial:-3---Your-first-test) - Creating your first test
