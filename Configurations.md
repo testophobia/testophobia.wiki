@@ -57,7 +57,7 @@ Testophobia instance:
 
 `tests`: (string|array) test definitions or glob path to test files
 
-`delayModifier`: (decimal) number multiplied to every delay value to help fine tune the required amount of delay (see [Image Scaling](https://github.com/testophobia/testophobia/wiki/Optimizations#delay-modifier))
+`delayModifier`: (decimal) number multiplied to every delay value to help fine tune the required amount of delay (see [Delay Modifier](https://github.com/testophobia/testophobia/wiki/Optimizations#delay-modifier))
 
 `pageLoadMax`: (number, in millis) explicit maximum amount of time the pages take to load (instead of counting on _networkidle_) (see [Page Load Max](https://github.com/testophobia/testophobia/wiki/Optimizations#page-load-max))
 
