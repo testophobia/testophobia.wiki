@@ -4,6 +4,6 @@ Since the test we wrote so far only validates the initial render of our home pag
 
 <img width="664" height="294" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-4-1.gif">
 
-<img width="664" height="294" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-4-2.png">
+<img width="664" height="647" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-4-2.png">
 
-<img width="664" height="294" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-4-3.gif">
+<img width="664" height="741" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-4-3.gif">
