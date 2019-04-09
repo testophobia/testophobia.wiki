@@ -5,6 +5,7 @@
     * [2   Generate new project](./Tutorial%3A-2---Generate-new-project)
     * [3   Your first test](./Tutorial%3A-3---Your-first-test)
     * [4   Handling test failures](./Tutorial%3A-4---Handling-test-failures)
+    * [5   Test actions](./Tutorial%3A-5---Test-actions)
   * [Viewer](./Viewer)
   * [Recorder](./Recorder)
   * [Javascript API](./Javascript-API)
