@@ -2,6 +2,7 @@
   * [Command Line Options](./Command-Line-Options)
   * [Configurations](./Configurations)
   * [Tutorial](./Tutorial)
+    * [1   Introduction](./Tutorial%3A-1---Introduction)
     * [2   Generate new project](./Tutorial%3A-2---Generate-new-project)
     * [3   Your first test](./Tutorial%3A-3---Your-first-test)
     * [4   Handling test failures](./Tutorial%3A-4---Handling-test-failures)
