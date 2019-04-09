@@ -3,6 +3,7 @@ the viewer will automatically be displayed in your default browser.
 
 <img width="320" height="289" src="https://raw.githubusercontent.com/testophobia/testophobia/HEAD/docs/images/testophobia-viewer2.gif">
 <img width="320" height="289" src="https://raw.githubusercontent.com/testophobia/testophobia/HEAD/docs/images/testophobia-viewer.gif">
+<br/><br/>
 
 The viewer provides a handy slider to quickly compare the test image and its corresponding golden image.  You also have
 the ability to display the __image diff__ (and adjust its opacity), as it is sometimes difficult to locate subtle
