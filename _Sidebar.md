@@ -8,6 +8,7 @@
     * [5   Test actions](./Tutorial%3A-5---Test-actions)
     * [6   Test actions 2](./Tutorial%3A-6---Test-actions-2)
     * [7   Recorder](./Tutorial%3A-7---Recorder)
+    * [8   Conclusion](./Tutorial%3A-8---Conclusion)
   * [Viewer](./Viewer)
   * [Recorder](./Recorder)
   * [Javascript API](./Javascript-API)
