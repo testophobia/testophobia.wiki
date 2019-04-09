@@ -4,6 +4,20 @@ Some folks would rather use a GUI to create and edit tests than write JavaScript
 
 The Recorder is a Chrome DevTools extension baked into a copy of Chromium.  It allows us to create/edit our Testophobia tests using the DevTools element inspector directly, and gives us the ability to playback our actions in the browser, to confirm they work.
 
-Let's walk through an example to get an idea of how awesome the Recorder is.
+Let's walk through an example to get an idea of how awesome the Recorder is.  We'll start with by running this command in root of our project:
+
+```bash
+> testophobia-recorder
+```
+
+This should launch Chromium, as well as automatically show the _DevTools_ window.  The _Elements_ panel of the DevTools should be selected by default.  We can then access the Testophobia tab in right-hand sidebar of the Elements panel.
+
+We're presented with the list of existing tests, with the ability to create a new test, edit the test metadata, or edit the overall project configs.  We can also click on the tests to edit/playback the actions of a given test.  Let's click the _contact-test.js_ and playback the current actions:
+
+TODO: IMG
+
+That's pretty useful.  Now let's also add a couple of new actions via the Recorder.  Here we'll use the search control in the header bar.  We need to click magnifying glass icon, enter some text, and then click the submit button:
+
+TODO: IMG
 
 
