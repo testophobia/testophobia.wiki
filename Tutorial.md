@@ -8,4 +8,4 @@ In the __examples__ folder of this repository is a dummy web site called _Black 
 
 Make sure you've [installed](https://github.com/testophobia/testophobia/wiki) the Testophobia library before moving forward.
 
-👉&nbsp;&nbsp;&nbsp;[Part 2](https://github.com/testophobia/testophobia/wiki/Tutorial:-2---Generate-new-project)
+👉&nbsp;&nbsp;&nbsp;[Part 2](https://github.com/testophobia/testophobia/wiki/Tutorial:-2---Generate-new-project) - Generating a new project
