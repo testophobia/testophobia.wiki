@@ -17,9 +17,9 @@ Testophobia instance:
 
 `defaultTime`: (number) Posix time (in ms), to be used as the current date/time for any calls to new Date() or Date.now() | default: 2068786800000 (July 23, 2035)
 
-`fileType`: (string) the image type to output (options: jpeg, png) | default: png
+`fileType`: (string) the image type to output (options: jpeg, png) (see [Image File Type](https://github.com/testophobia/testophobia/wiki/Optimizations#image-file-type)) | default: png
 
-`quality`: (number) if jpeg fileType, the quality setting (1-100) for the image | default: 80
+`quality`: (number) if jpeg fileType, the quality setting (1-100) for the image (see [Image Quality](https://github.com/testophobia/testophobia/wiki/Optimizations#image-quality)) | default: 80
 
 `dimensions`: (array) the type / dimensions for the browser window | default: desktop (1024x768) and mobile (375x812)
 
@@ -31,7 +31,7 @@ Testophobia instance:
 
 - `scale`: (decimal) the scale of the screenshot by percentage (from 0 to 1) (see [Image Scaling](https://github.com/testophobia/testophobia/wiki/Optimizations#image-scaling)) | default: 1
 
-`clipRegions`: (array) Region of the window to capture (vs. the whole window) | default null
+`clipRegions`: (array) Region of the window to capture (vs. the whole window) (see [Clip Regions](https://github.com/testophobia/testophobia/wiki/Optimizations#clip-regions)) | default null
 
 - `type`: (string) dimension name this maps to
 
@@ -57,9 +57,9 @@ Testophobia instance:
 
 `tests`: (string|array) test definitions or glob path to test files
 
-`delayModifier`: (decimal) number multiplied to every delay value to help fine tune the required amount of delay
+`delayModifier`: (decimal) number multiplied to every delay value to help fine tune the required amount of delay (see [Image Scaling](https://github.com/testophobia/testophobia/wiki/Optimizations#delay-modifier))
 
-`pageLoadMax`: (number, in millis) explicit maximum amount of time the pages take to load (instead of counting on _networkidle_)
+`pageLoadMax`: (number, in millis) explicit maximum amount of time the pages take to load (instead of counting on _networkidle_) (see [Page Load Max](https://github.com/testophobia/testophobia/wiki/Optimizations#page-load-max))
 
 ### Test Definition
 
