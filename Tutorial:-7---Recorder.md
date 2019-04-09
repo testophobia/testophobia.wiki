@@ -14,10 +14,10 @@ This should launch Chromium, as well as automatically show the _DevTools_ window
 
 We're presented with the list of existing tests, with the ability to create a new test, edit the test metadata, or edit the overall project configs.  We can also click on the tests to edit/playback the actions of a given test.  Let's click the _contact-test.js_ and playback the current actions:
 
-TODO: IMG
+<img width="664" height="885" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-7-1.gif">
 
 That's pretty useful.  Now let's also add a couple of new actions via the Recorder.  Here we'll use the search control in the header bar.  We need to click magnifying glass icon, enter some text, and then click the submit button:
 
-TODO: IMG
+<img width="664" height="885" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-7-2.gif">
 
 
