@@ -38,3 +38,45 @@ As you can see, this re-generated golden images for both of our tests, and then 
 
 The path can also contain [globs](https://www.npmjs.com/package/glob#glob-primer) for more control over which files are executed.
 
+Ok, now let's add a test action.  The first one we'll add is a __scroll__ action.  If you notice, the golden image generated for the contact page is a bit longer than our configured browser dimensions, so it would be good to scroll the page down and validate the whole thing.  We can do that by adding a scroll action to the _contact_ test:
+
+```javascript
+export default {
+  "name": "contact",
+  "path": "/contact.html",
+  "actions": [
+    {
+      "description": "Scroll page to 500",
+      "type": "scroll",
+      "target": "html",
+      "scrollTop": "500"
+    }
+  ]
+};
+```
+
+Now, if we re-gen our goldens for this test, we would see we have two images for each test dimension now.  The initial state image, and one where the browser has been scrolled.
+
+One thing you may have noticed is that checking the golden images using your file manager might be getting tricky.  The file names of the images are not human-readable, and the images my be out of order.  __Testophobia Viewer__ to the rescue!
+
+Just run `testophobia-viewer -g` and you'll be able to walk through your golden images.  It will show you the test description with the image, to more easily understand if you're seeing the image you expect to.
+
+TODO -img
+
+As we look at the golden images for the contact page, we might notice that the desktop version is scrolling between the two images, but the mobile version doesn't need to be scrolled, since it all fits in our currently configure dimensions for mobile.  So, we can modify our test to fix that, and skip generation of this action:
+
+```javascript
+  "actions": [
+    {
+      "description": "Scroll page to 500",
+      "type": "scroll",
+      "target": "html",
+      "scrollTop": "500",
+      "excludeDimensions": ["mobile"]
+    }
+  ]
+```
+
+We've told Testophobia to exclude the _mobile_ dimensions for this particular action; it will no longer generate or validate this action for mobile.
+
+👉&nbsp;&nbsp;&nbsp;[Part 6](https://github.com/testophobia/testophobia/wiki/Tutorial:-6---Test-actions-2) - Test Actions - part 2
