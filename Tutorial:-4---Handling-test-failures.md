@@ -10,4 +10,6 @@ Once the test run finishes, we can see the errors listed in the console.  In add
 
 There's also an _Apply Golden_ feature available.  Let's say this code change wasn't an accident, but is a change we intended to make.  That means that the _golden image_ is actually the incorrect image now, and the new _test image_ should be used as the golden going forward.  We can click the Apply Golden button to save the test image as the golden, without the need to re-run `testophobia -g`.
 
+When you're done using the viewer, close your browser tab and Ctrl+C your terminal. 
+
 👉&nbsp;&nbsp;&nbsp;[Part 5](https://github.com/testophobia/testophobia/wiki/Tutorial:-5---Test-actions) - Test Actions
