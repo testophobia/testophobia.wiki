@@ -76,5 +76,6 @@ Ok, cool.  Now, we have the form itself, which has some basic field validation b
 Let's generate these new goldens, and then take one last look at the Viewer to confirm they look ok:
 
 <img width="664" height="731" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-6-1.gif">
+<br/><br/>
 
 👉&nbsp;&nbsp;&nbsp;[Part 7](https://github.com/testophobia/testophobia/wiki/Tutorial:-7---Recorder) - Testophobia Recorder
