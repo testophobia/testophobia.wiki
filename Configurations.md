@@ -19,7 +19,7 @@ Testophobia instance:
 
 `fileType`: (string) the image type to output (options: jpeg, png) (see [Image File Type](https://github.com/testophobia/testophobia/wiki/Optimizations#image-file-type)) | default: png
 
-`quality`: (number) if jpeg fileType, the quality setting (1-100) for the image (see [Image Quality](https://github.com/testophobia/testophobia/wiki/Optimizations#image-quality)) | default: 80
+`quality`: (number) if jpeg fileType, the quality setting (1-100) for the image | default: 80
 
 `dimensions`: (array) the type / dimensions for the browser window | default: desktop (1024x768) and mobile (375x812)
 
