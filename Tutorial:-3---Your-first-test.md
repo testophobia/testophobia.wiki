@@ -29,5 +29,5 @@ testophobia
 For good measure, let's run the tests now, and confirm that we have a match:
 
 <img width="664" height="294" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-3-3.gif">
-
+<br/><br/>
 👉&nbsp;&nbsp;&nbsp;[Part 4](https://github.com/testophobia/testophobia/wiki/Tutorial:-4---Handling-test-failures) - Handling Test Failures
