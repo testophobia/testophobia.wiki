@@ -1,8 +1,9 @@
-👉&nbsp;&nbsp;&nbsp;[Part 1](https://github.com/testophobia/testophobia/wiki/Tutorial:-1---Introduction) - Introduction
+For this tutorial, we'll walk through adding Testophobia tests to a web project from scratch, and show some of the workflows that bring together all of the aspects of the Testophobia library and accompanying tools.
+
+In the __examples__ folder of this repository is a dummy web site called _Black & White_<sup>\*</sup>, which will serve as our test subject.  If you want to follow along with the tutorial, you can make a copy of the _examples/black-and-white/site_ folder to a new location
+
+<sup>\* Credit to [ThemeWagon](https://themewagon.com/themes/black-n-white-clean-responsive-blog-template/) for the use of the Black and White site template</sup>
+
+Make sure you've [installed](https://github.com/testophobia/testophobia/wiki) the Testophobia library before moving forward.
+
 👉&nbsp;&nbsp;&nbsp;[Part 2](https://github.com/testophobia/testophobia/wiki/Tutorial:-2---Generate-new-project) - Generating a new project
-👉&nbsp;&nbsp;&nbsp;[Part 3](https://github.com/testophobia/testophobia/wiki/Tutorial:-3---Your-first-test) - Creating your first test
-👉&nbsp;&nbsp;&nbsp;[Part 4](https://github.com/testophobia/testophobia/wiki/Tutorial:-4---Handling-test-failures) - Handling Test Failures
-👉&nbsp;&nbsp;&nbsp;[Part 5](https://github.com/testophobia/testophobia/wiki/Tutorial:-5---Test-actions) - Test Actions
-👉&nbsp;&nbsp;&nbsp;[Part 6](https://github.com/testophobia/testophobia/wiki/Tutorial:-6---Test-actions-2) - Test Actions - part 2
-👉&nbsp;&nbsp;&nbsp;[Part 7](https://github.com/testophobia/testophobia/wiki/Tutorial:-7---Recorder) - Testophobia Recorder
-👉&nbsp;&nbsp;&nbsp;[Part 8](https://github.com/testophobia/testophobia/wiki/Tutorial:-8---Conclusion) - Conclusion
