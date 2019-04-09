@@ -29,7 +29,7 @@ Testophobia instance:
 
 - `height`: (number, in px) the desired height of the screenshot
 
-- `scale`: (decimal) the scale of the screenshot by percentage (from 0 to 1) (see [[Image Scaling|Image Scaling]]) | default: 1
+- `scale`: (decimal) the scale of the screenshot by percentage (from 0 to 1) (see [Image Scaling](https://github.com/testophobia/testophobia/wiki/Optimizations#image-scaling)) | default: 1
 
 `clipRegions`: (array) Region of the window to capture (vs. the whole window) | default null
 
