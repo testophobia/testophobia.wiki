@@ -20,4 +20,4 @@ That's pretty useful.  Now let's also add a couple of new actions via the Record
 
 <img width="664" height="885" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-7-2.gif">
 
-
+👉&nbsp;&nbsp;&nbsp;[Part 8](https://github.com/testophobia/testophobia/wiki/Tutorial:-8---Conclusion) - Conclusion
