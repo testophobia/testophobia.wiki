@@ -7,6 +7,7 @@
     * [4   Handling test failures](./Tutorial%3A-4---Handling-test-failures)
     * [5   Test actions](./Tutorial%3A-5---Test-actions)
     * [6   Test actions 2](./Tutorial%3A-6---Test-actions-2)
+    * [7   Recorder](./Tutorial%3A-7---Recorder)
   * [Viewer](./Viewer)
   * [Recorder](./Recorder)
   * [Javascript API](./Javascript-API)
