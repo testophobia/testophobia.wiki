@@ -12,11 +12,13 @@ experimentation and YMMV.
 
 ## Clip Regions
 
-TODO
+For many pages, you may have areas that don't need to be validated in every snapshot, and may cause unnecessary multitudes of test failures.  An example of this would be a header bar or main navigation.  You could create a few tests to test these areas directly, but for the rest of your application, you might not need to revalidate them during your other tests.  Worse yet, if you make a change to these areas, you'll break all of your tests, instead of just a few that pertain to these areas.
+
+The `clipRegions` feature allows you to configure a test/action to only validate a region of the browser window.  Not only does this help with the aforementioned issue, but can also help you reduce the footprint of the golden images on disk.
 
 ## Delay Modifier
 
-TODO
+This little feature allows you to specify a multiplier that is applied to all `delay` configurations throughout your suite of tests.  This essentially provides a dial to speed up/slow down the overall test execution.
 
 ## Page Load Max
 
