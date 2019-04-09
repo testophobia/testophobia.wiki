@@ -61,7 +61,7 @@ One thing you may have noticed is that checking the golden images using your fil
 
 Just run `testophobia-viewer -g` and you'll be able to walk through your golden images.  It will show you the test description with the image, to more easily understand if you're seeing the image you expect to.
 
-TODO -img
+<img width="664" height="740" src="https://github.com/testophobia/testophobia/wiki/img/tutorial-5-1.gif">
 
 As we look at the golden images for the contact page, we might notice that the desktop version is scrolling between the two images, but the mobile version doesn't need to be scrolled, since it all fits in our currently configure dimensions for mobile.  So, we can modify our test to fix that, and skip generation of this action:
 
