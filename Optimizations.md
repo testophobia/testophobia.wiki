@@ -1,10 +1,7 @@
 ## Image File Type
 
-TODO
-
-## Image Quality
-
-TODO
+Testophobia currently supports PNG and JPEG image formats.  PNG is the default, and is a lossless image format. 
+ However, when storage or I/O is a concern, you can opt to use JPEG instead, but be aware, since it a lossy format, you'll need to lean heavily on the `threshold` configuration, which controls how strict the image comparison will be.  By finding the right combination of the threshold/quality/scale configs, you can potentially shrink your golden images down considerably, and still catch small differences.  
 
 ## Image Scaling
 
