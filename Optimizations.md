@@ -20,4 +20,4 @@ TODO
 
 ## Page Load Max
 
-TODO
+By default, when navigating pages, Testophobia will wait until _networkidle_ to begin executing tests.  Depending on your page/app, there may be network activity that is not related to rendering. In that case, you may be able to save significant time by using the `pageLoadMax` config value, which allows you to override this behavior and set an explicit time (in millis) for Testophobia to wait before assuming the page load is done and ready for testing.
