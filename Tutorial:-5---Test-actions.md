@@ -55,7 +55,7 @@ export default {
 };
 ```
 
-Now, if we re-gen our goldens for this test, we would see we have two images for each test dimension now.  The initial state image and one where the browser has been scrolled.
+Now, if we re-gen our goldens for this test, we would see we have two images for each test dimension now: the initial state image and one where the browser has been scrolled.
 
 One thing you may have noticed is that checking the golden images using your file manager might be getting tricky.  The file names of the images are not human-readable, and the images may be out of order.  __Testophobia Viewer__ to the rescue!
 
