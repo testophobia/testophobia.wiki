@@ -1,11 +1,12 @@
 The __testophobia__ command optionally takes a few additional arguments:
 
-`[<file|directory|glob> ...]`: Tests can be run ad-hoc by passing the path/glob as a parameter.  This overrides the
+`[<file|directory|glob> ...]`: Tests can be run ad-hoc by passing the path/[glob](https://www.npmjs.com/package/glob#glob-primer) as a parameter.  This overrides the
 __tests__ configuration value. Example:
 
 ```
 $ testophobia "path/to/my/tests/**/*-test.js"
 ```
+<sup>** Be sure to quote your glob path, to avoid shell expansion.</sup>
 
 `--bail | -b`: exit immediately upon first test failure
 
