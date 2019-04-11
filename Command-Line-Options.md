@@ -19,4 +19,4 @@ $ testophobia path/to/my/tests/**/*-test.js
 
 `--verbose | -v`: provides additional output during Testophobia invocations
 
-`--clear | -c`: deletes all of the generated golden/test/diff images and directories
+`--clear | -c`: deletes all of the generated test/diff images and directories.  Add the `-g` option to also delete the goldens directory.  Include path/glob to further control what is deleted, e.g. `testophobia -c "testophobia/*/mobile/*/*.jpeg"` to delete all golden/diff/test images found in _mobile_ folders 
