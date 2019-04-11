@@ -125,6 +125,12 @@ Test definition properties:
 
 - `hover` - hover the mouse over the specified target
 
+- `drag` - mouse down on the target, drag by an X/Y axis amount, and mouse up
+
+  - `x`: (number) the amount to move the mouse on the X axis (positive or negative)
+
+  - `y`: (number) the amount to move the mouse on the Y axis (positive or negative)
+
 `target`: (\*) the target HTML element to perform the action on. Takes a selector or element reference
 
 `delay`: (number) the amount of time (in ms) to delay before taking a screenshot, after performing the action
