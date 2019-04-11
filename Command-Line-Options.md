@@ -4,7 +4,7 @@ The __testophobia__ command optionally takes a few additional arguments:
 __tests__ configuration value. Example:
 
 ```
-$ testophobia path/to/my/tests/**/*-test.js
+$ testophobia "path/to/my/tests/**/*-test.js"
 ```
 
 `--bail | -b`: exit immediately upon first test failure
