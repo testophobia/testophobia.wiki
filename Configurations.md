@@ -136,3 +136,5 @@ Test definition properties:
 `skipScreen`: (boolean) whether to skip taking a screenshot after performing the action
 
 `excludeDimensions`: (array) list of dimensions for which the screen capture of the action should be ignored
+
+`blurActiveElement`: (boolean) whether to unfocus the currently focused element before the snapshot
