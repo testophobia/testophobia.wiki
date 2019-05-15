@@ -1,11 +1,12 @@
 The __testophobia__ command optionally takes a few additional arguments:
 
-`[<file|directory|glob> ...]`: Tests can be run ad-hoc by passing the path/glob as a parameter.  This overrides the
+`[<file|directory|glob> ...]`: Tests can be run ad-hoc by passing the path/[glob](https://www.npmjs.com/package/glob#glob-primer) as a parameter.  This overrides the
 __tests__ configuration value. Example:
 
 ```
-$ testophobia path/to/my/tests/**/*-test.js
+$ testophobia "path/to/my/tests/**/*-test.js"
 ```
+<sup>** Be sure to quote your glob path, to avoid shell expansion.</sup>
 
 `--bail | -b`: exit immediately upon first test failure
 
@@ -19,4 +20,4 @@ $ testophobia path/to/my/tests/**/*-test.js
 
 `--verbose | -v`: provides additional output during Testophobia invocations
 
-`--clear | -c`: deletes all of the generated golden/test/diff images and directories
+`--clear | -c`: deletes all of the generated test/diff images and directories.  Add the `-g` option to also delete the goldens directory.  Include path/glob to further control what is deleted, e.g. `testophobia -c "testophobia/*/mobile/*/*.jpeg"` to delete all golden/diff/test images found in _mobile_ folders 
