@@ -8,6 +8,8 @@ $ testophobia "path/to/my/tests/**/*-test.js"
 ```
 <sup>** Be sure to quote your glob path, to avoid shell expansion.</sup>
 
+`--max-parallel [num] | -p [num]`  The maximum number of tests to run concurrently. (otherwise, tests run in series)
+
 `--bail | -b`: exit immediately upon first test failure
 
 `--debug | -d`: provides additional output during tests, runs a full version of chromium, pipes browser console output to local CLI
@@ -20,4 +22,6 @@ $ testophobia "path/to/my/tests/**/*-test.js"
 
 `--verbose | -v`: provides additional output during Testophobia invocations
 
-`--clear | -c`: deletes all of the generated test/diff images and directories.  Add the `-g` option to also delete the goldens directory.  Include path/glob to further control what is deleted, e.g. `testophobia -c "testophobia/*/mobile/*/*.jpeg"` to delete all golden/diff/test images found in _mobile_ folders 
+`--clear | -c`: deletes all of the generated test/diff images and directories.  Add the `-g` option to also delete the goldens directory.  Include path/glob to further control what is deleted, e.g. `testophobia -c "testophobia/*/mobile/*/*.jpeg"` to delete all golden/diff/test images found in _mobile_ folders
+
+`--log-output |  -l`: logging the output rather than a terminal output (ex: for Continuous Integration)
