@@ -61,6 +61,10 @@ Testophobia instance:
 
 `pageLoadMax`: (number, in millis) explicit maximum amount of time the pages take to load (instead of counting on _networkidle_) (see [Page Load Max](https://github.com/testophobia/testophobia/wiki/Optimizations#page-load-max))
 
+`before`: (function/Promise) Code to be run before the entire test suite starts, current args: [request](https://github.com/request/request)
+
+`after`: (function/Promise) Code to be run after the entire test suite completes, current args: [request](https://github.com/request/request)
+
 ### Test Definition
 
 Test definition properties:
@@ -80,6 +84,10 @@ Test definition properties:
 `actionsClipRegions`: (array) if set, along with clipRegions, will affect all of the action screenshots, while clipRegions only affects the initial test screenshot | default null
 
 `skipScreen`: (boolean) whether to skip taking the initial screenshot after loading
+
+`before`: (function/Promise) Code to be run before the test starts, current args: [request](https://github.com/request/request)
+
+`after`: (function/Promise) Code to be run after the test completes, current args: [request](https://github.com/request/request)
 
 `actions`: (array) list of interactions to perform sequentially. Each action is an object consisting of an _Action Definition_.
 
