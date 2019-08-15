@@ -129,6 +129,8 @@ Test definition properties:
 
   - `value`: (string) the string of text to _type_ into the element
 
+  - `replace`: (string) clear the existing text before typing the value
+
 - `clearInput` - simulate a _select-all_ and _backspace_ on an input element
 
 - `hover` - hover the mouse over the specified target
@@ -138,6 +140,10 @@ Test definition properties:
   - `x`: (number) the amount to move the mouse on the X axis (positive or negative)
 
   - `y`: (number) the amount to move the mouse on the Y axis (positive or negative)
+
+- `triggerOpenFileDialog` - click the target element (which opens a file dialog) and provide the file path as the chosen file
+
+  - `filePath`: (string) the file path to the file that will be used (absolute or relative to the CWD) 
 
 `target`: (string) the target HTML element to perform the action on, as a selector.  Will attempt to cross shadowDOM boundaries.
 
