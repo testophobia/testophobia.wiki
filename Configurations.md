@@ -1,6 +1,8 @@
 The following options are available in the Testophobia config file, or via the configuration object passed to the
 Testophobia instance:
 
+<sub>** Note - You can also create a .testophobia.config.js (with a leading dot) which can be used to override the other configuration values.  It uses the same structure as the main testophobia.config.js file.  This file can live in the CWD, parent directory, or your home directory (or ~/.config).</sub>
+
 ### testophobia.config.js
 
 `projectDir`: (string) the desired root project directory for the project | default: cwd
