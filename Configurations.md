@@ -57,7 +57,7 @@ Testophobia instance:
 
 `threshold`: (decimal) sets the strictness of the comparison (from 0 to 1) | default: 0.2
 
-`tests`: (string|array) test definitions or glob path to test files
+`tests`: (string) glob path to test files
 
 `delayModifier`: (decimal) number multiplied to every delay value to help fine tune the required amount of delay (see [Delay Modifier](https://github.com/testophobia/testophobia/wiki/Optimizations#delay-modifier))
 
