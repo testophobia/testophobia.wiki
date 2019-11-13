@@ -28,4 +28,6 @@ __npx__ command when invoking __testophobia__.
 
 View the [[Tutorial|Tutorial]]
 
+See some [Examples](https://github.com/testophobia/testophobia/tree/master/examples)
+
 See all [[Configuration Options|Configurations]]
