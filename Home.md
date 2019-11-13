@@ -4,7 +4,7 @@ Testophobia runs your web site/application in a headless web browser<sup>\*</sup
 specify, taking screenshots of the page along the way.  It will compare these snapshots to previously taken versions
 (that are known to be correct), and validate that the page still looks and behaves as it should.
 
-<sup>\* Only Google Chrome currently</sup>
+<sup>\* Only Google Chrome currently, and Firefox on an experimental branch</sup>
 
 ## Install
 
@@ -24,7 +24,7 @@ Once installed, you'll be able to run the __testophobia__ command.  If the comma
 directory is probably missing from your PATH. If you did not install Testophobia globally, you'll want to prepend the
 __npx__ command when invoking __testophobia__.
 
-## Next Steps 
+## Next Steps
 
 View the [[Tutorial|Tutorial]]
 

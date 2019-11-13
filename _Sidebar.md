@@ -12,7 +12,6 @@
     * [8   Conclusion](./Tutorial%3A-8---Conclusion)
   * [Viewer](./Viewer)
   * [Recorder](./Recorder)
-  * [Javascript API](./Javascript-API)
   * [Optimizations](./Optimizations)
 
 
