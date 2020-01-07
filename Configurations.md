@@ -129,6 +129,14 @@ Test definition properties:
 
   - `key`: (string) the KeyboardEvent key for the key event being dispatched.
 
+- `mouseevent` - dispatch a mouse event on the target element
+
+  - `eventName`: (string) the mouse event name, such as mousedown, mouseup, etc.
+
+  - `clientX`: (number) the clientX for the mouse event.
+
+  - `clientY`: (number) the clientY for the mouse event.
+
 - `input` - mimic the keyboard _typing_ the value into the element
 
   - `value`: (string) the string of text to _type_ into the element
