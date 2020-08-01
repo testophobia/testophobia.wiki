@@ -171,6 +171,6 @@ Test definition properties:
 
 `excludeDimensions`: (array) list of dimensions for which the screen capture of the action should be ignored
 
-`blurActiveElement`: (boolean) whether to unfocus the currently focused element before the snapshot
+`blurAfterAction`: (boolean) whether to unfocus the target element before the snapshot
 
 `navigateBackAfterAction`: (boolean) navigate the browser back after the action and screenshot are performed
