@@ -66,6 +66,8 @@ And in your other terminal in the _viewer_ directory, run:
 
 ## Testophobia Recorder Automated Tests
 
+# ** The Recorder extension has been discontinued **
+
 There are also a set of Testophobia tests to regression test the __Testophobia Recorder__.  These tests are found in the _recorder_ directory.
 
 To execute these tests, open a terminal in the _recorder_ directory, and then run:
