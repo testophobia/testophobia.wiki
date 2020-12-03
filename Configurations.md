@@ -23,6 +23,8 @@ Testophobia instance:
 
 `quality`: (number) if jpeg fileType, the quality setting (1-100) for the image | default: 80
 
+`browser`: (string|array) browser(s) to run the tests in. can be a single string or array of strings. options include: chromium, webkit, firefox | default: chromium
+
 `dimensions`: (array) the type / dimensions for the browser window | default: desktop (1024x768) and mobile (375x812)
 
 - `type`: (string) the desired name of the defined device/resolution/dimension
