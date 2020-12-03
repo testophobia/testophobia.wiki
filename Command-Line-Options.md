@@ -16,6 +16,8 @@ $ testophobia "path/to/my/tests/**/*-test.js"
 
 `--golden | -g`: generate the golden screenshots
 
+`--browser | -w`: override the configured browser(s). use one of: <chromium|firefox|webkit>
+
 `--init | -i`: generate a Testophobia config file or test file
 
 `--skip-viewer | -s`: prevents the Testophobia viewer from displaying automatically on test failure
