@@ -176,3 +176,5 @@ Test definition properties:
 `blurAfterAction`: (boolean) whether to unfocus the target element before the snapshot
 
 `navigateBackAfterAction`: (boolean) navigate the browser back after the action and screenshot are performed
+
+`hideMouse`: (boolean) move the mouse cursor off-screen before the snapshot
