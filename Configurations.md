@@ -65,6 +65,8 @@ Testophobia instance:
 
 `pageLoadMax`: (number, in millis) explicit maximum amount of time the pages take to load (instead of counting on _networkidle_) (see [Page Load Max](https://github.com/testophobia/testophobia/wiki/Optimizations#page-load-max))
 
+`loadExtraDelay`: (number, in millis) additional milliseconds to wait after receiving _networkidle_, when initially loading the page
+
 `before`: (function/Promise) Code to be run before the entire test suite starts, current args: [request](https://github.com/request/request)
 
 `after`: (function/Promise) Code to be run after the entire test suite completes, current args: [request](https://github.com/request/request)
